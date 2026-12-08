@@ -288,6 +288,7 @@ Practicing My DSA skills
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Harshal24-01/DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0648-replace-words](https://github.com/Harshal24-01/DSA/tree/master/0648-replace-words) |
 | [0771-jewels-and-stones](https://github.com/Harshal24-01/DSA/tree/master/0771-jewels-and-stones) |
+| [0830-positions-of-large-groups](https://github.com/Harshal24-01/DSA/tree/master/0830-positions-of-large-groups) |
 | [1002-find-common-characters](https://github.com/Harshal24-01/DSA/tree/master/1002-find-common-characters) |
 | [1436-destination-city](https://github.com/Harshal24-01/DSA/tree/master/1436-destination-city) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Harshal24-01/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
