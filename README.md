@@ -208,6 +208,7 @@ Practicing My DSA skills
 | [0169-majority-element](https://github.com/Harshal24-01/DSA/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/Harshal24-01/DSA/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/Harshal24-01/DSA/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/Harshal24-01/DSA/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/Harshal24-01/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Harshal24-01/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Harshal24-01/DSA/tree/master/0268-missing-number) |
@@ -274,6 +275,7 @@ Practicing My DSA skills
 | [0171-excel-sheet-column-number](https://github.com/Harshal24-01/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/Harshal24-01/DSA/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/Harshal24-01/DSA/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/Harshal24-01/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Harshal24-01/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Harshal24-01/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Harshal24-01/DSA/tree/master/0345-reverse-vowels-of-a-string) |
