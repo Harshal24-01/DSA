@@ -129,6 +129,7 @@ Practicing My DSA skills
 | [0876-middle-of-the-linked-list](https://github.com/Harshal24-01/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/Harshal24-01/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harshal24-01/DSA/tree/master/0922-sort-array-by-parity-ii) |
+| [0925-long-pressed-name](https://github.com/Harshal24-01/DSA/tree/master/0925-long-pressed-name) |
 | [0969-pancake-sorting](https://github.com/Harshal24-01/DSA/tree/master/0969-pancake-sorting) |
 | [0977-squares-of-a-sorted-array](https://github.com/Harshal24-01/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/Harshal24-01/DSA/tree/master/1089-duplicate-zeros) |
@@ -305,6 +306,7 @@ Practicing My DSA skills
 | [0748-shortest-completing-word](https://github.com/Harshal24-01/DSA/tree/master/0748-shortest-completing-word) |
 | [0771-jewels-and-stones](https://github.com/Harshal24-01/DSA/tree/master/0771-jewels-and-stones) |
 | [0830-positions-of-large-groups](https://github.com/Harshal24-01/DSA/tree/master/0830-positions-of-large-groups) |
+| [0925-long-pressed-name](https://github.com/Harshal24-01/DSA/tree/master/0925-long-pressed-name) |
 | [1002-find-common-characters](https://github.com/Harshal24-01/DSA/tree/master/1002-find-common-characters) |
 | [1436-destination-city](https://github.com/Harshal24-01/DSA/tree/master/1436-destination-city) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Harshal24-01/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
