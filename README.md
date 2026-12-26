@@ -305,6 +305,7 @@ Practicing My DSA skills
 | [0648-replace-words](https://github.com/Harshal24-01/DSA/tree/master/0648-replace-words) |
 | [0748-shortest-completing-word](https://github.com/Harshal24-01/DSA/tree/master/0748-shortest-completing-word) |
 | [0771-jewels-and-stones](https://github.com/Harshal24-01/DSA/tree/master/0771-jewels-and-stones) |
+| [0796-rotate-string](https://github.com/Harshal24-01/DSA/tree/master/0796-rotate-string) |
 | [0830-positions-of-large-groups](https://github.com/Harshal24-01/DSA/tree/master/0830-positions-of-large-groups) |
 | [0925-long-pressed-name](https://github.com/Harshal24-01/DSA/tree/master/0925-long-pressed-name) |
 | [1002-find-common-characters](https://github.com/Harshal24-01/DSA/tree/master/1002-find-common-characters) |
@@ -475,6 +476,7 @@ Practicing My DSA skills
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harshal24-01/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/Harshal24-01/DSA/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
