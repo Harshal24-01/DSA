@@ -20,6 +20,7 @@ Practicing My DSA skills
 | [0047-permutations-ii](https://github.com/Harshal24-01/DSA/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Harshal24-01/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Harshal24-01/DSA/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Harshal24-01/DSA/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Harshal24-01/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Harshal24-01/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Harshal24-01/DSA/tree/master/0078-subsets) |
@@ -153,6 +154,7 @@ Practicing My DSA skills
 | [0018-4sum](https://github.com/Harshal24-01/DSA/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/Harshal24-01/DSA/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Harshal24-01/DSA/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Harshal24-01/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Harshal24-01/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Harshal24-01/DSA/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Harshal24-01/DSA/tree/master/0148-sort-list) |
@@ -562,6 +564,7 @@ Practicing My DSA skills
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Harshal24-01/DSA/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/Harshal24-01/DSA/tree/master/0455-assign-cookies) |
 | [1122-relative-sort-array](https://github.com/Harshal24-01/DSA/tree/master/1122-relative-sort-array) |
 ## Breadth-First Search
